@@ -1,0 +1,24 @@
+# 依赖项
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 构建产物
+build/
+dist/
+*.apk
+
+# 环境变量
+.env
+
+# IDE文件
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Android
+android/build/
+android/app/build/
+android/.gradle/
