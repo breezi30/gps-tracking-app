@@ -1,0 +1,22 @@
+R_DEF: Internal format may change without notice
+local
+color colorAccent
+color colorPrimary
+color colorPrimaryDark
+color primary
+color secondary
+id check_permissions_button
+id device_id_text
+id reset_device_id_button
+id save_interval_button
+id settings_button
+id start_tracking_button
+id stop_tracking_button
+id upload_interval_edit
+layout activity_main
+layout activity_settings
+string app_name
+string hello_world
+style Theme.GPSTracking
+xml backup_rules
+xml data_extraction_rules

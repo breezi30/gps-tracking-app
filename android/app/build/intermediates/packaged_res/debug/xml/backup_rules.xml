@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 不备份位置数据，因为它们会定期上传到服务器 -->
+</full-backup-content>

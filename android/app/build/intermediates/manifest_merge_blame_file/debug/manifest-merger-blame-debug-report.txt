@@ -1,0 +1,188 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.gpstracking.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- 位置权限 -->
+12    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+12-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:6:5-79
+12-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:6:22-76
+13    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+13-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:7:5-81
+13-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:7:22-78
+14    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+14-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:8:5-85
+14-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:8:22-82
+15
+16    <!-- 网络权限 -->
+17    <uses-permission android:name="android.permission.INTERNET" />
+17-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:11:5-67
+17-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:11:22-64
+18    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+18-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:12:5-79
+18-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:12:22-76
+19
+20    <!-- 后台运行权限 -->
+21    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+21-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:15:5-77
+21-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:15:22-74
+22    <uses-permission android:name="android.permission.WAKE_LOCK" />
+22-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:16:5-68
+22-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:16:22-65
+23
+24    <permission
+24-->[androidx.core:core:1.9.0] C:\Users\Asus\.gradle\caches\transforms-3\5d4bfdd9a03f397dd627483301e179a1\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+25        android:name="com.gpstracking.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+25-->[androidx.core:core:1.9.0] C:\Users\Asus\.gradle\caches\transforms-3\5d4bfdd9a03f397dd627483301e179a1\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+26        android:protectionLevel="signature" />
+26-->[androidx.core:core:1.9.0] C:\Users\Asus\.gradle\caches\transforms-3\5d4bfdd9a03f397dd627483301e179a1\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+27
+28    <uses-permission android:name="com.gpstracking.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+28-->[androidx.core:core:1.9.0] C:\Users\Asus\.gradle\caches\transforms-3\5d4bfdd9a03f397dd627483301e179a1\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+28-->[androidx.core:core:1.9.0] C:\Users\Asus\.gradle\caches\transforms-3\5d4bfdd9a03f397dd627483301e179a1\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+29
+30    <application
+30-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:18:5-52:19
+31        android:allowBackup="true"
+31-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:19:9-35
+32        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+32-->[androidx.core:core:1.9.0] C:\Users\Asus\.gradle\caches\transforms-3\5d4bfdd9a03f397dd627483301e179a1\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+33        android:dataExtractionRules="@xml/data_extraction_rules"
+33-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:20:9-65
+34        android:debuggable="true"
+35        android:extractNativeLibs="true"
+36        android:fullBackupContent="@xml/backup_rules"
+36-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:21:9-54
+37        android:icon="@android:drawable/ic_menu_compass"
+37-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:22:9-57
+38        android:label="@string/app_name"
+38-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:23:9-41
+39        android:supportsRtl="true"
+39-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:24:9-35
+40        android:testOnly="true"
+41        android:theme="@style/Theme.GPSTracking" >
+41-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:25:9-49
+42        <activity
+42-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:28:9-35:20
+43            android:name="com.gpstracking.app.MainActivity"
+43-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:29:13-41
+44            android:exported="true" >
+44-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:30:13-36
+45            <intent-filter>
+45-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:31:13-34:29
+46                <action android:name="android.intent.action.MAIN" />
+46-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:32:17-69
+46-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:32:25-66
+47
+48                <category android:name="android.intent.category.LAUNCHER" />
+48-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:33:17-77
+48-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:33:27-74
+49            </intent-filter>
+50        </activity>
+51        <activity
+51-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:37:9-39:40
+52            android:name="com.gpstracking.app.SettingsActivity"
+52-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:38:13-45
+53            android:exported="false" />
+53-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:39:13-37
+54
+55        <!-- 后台定位服务 -->
+56        <service
+56-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:43:9-46:56
+57            android:name="com.gpstracking.app.LocationService"
+57-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:44:13-44
+58            android:exported="false"
+58-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:45:13-37
+59            android:foregroundServiceType="location" />
+59-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:46:13-53
+60
+61        <!-- 配置元数据 -->
+62        <meta-data
+62-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:49:9-51:69
+63            android:name="com.google.android.gms.version"
+63-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:50:13-58
+64            android:value="@integer/google_play_services_version" />
+64-->C:\Users\Asus\Documents\trae_projects\GPS0407\android\app\src\main\AndroidManifest.xml:51:13-66
+65
+66        <activity
+66-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\Asus\.gradle\caches\transforms-3\dcd3c482907349d138a24837d14d4c37\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:9-22:45
+67            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+67-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\Asus\.gradle\caches\transforms-3\dcd3c482907349d138a24837d14d4c37\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:19-85
+68            android:exported="false"
+68-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\Asus\.gradle\caches\transforms-3\dcd3c482907349d138a24837d14d4c37\transformed\play-services-base-18.1.0\AndroidManifest.xml:22:19-43
+69            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+69-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\Asus\.gradle\caches\transforms-3\dcd3c482907349d138a24837d14d4c37\transformed\play-services-base-18.1.0\AndroidManifest.xml:21:19-78
+70
+71        <provider
+71-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Asus\.gradle\caches\transforms-3\56421441767febfd92a36dc17f884646\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+72            android:name="androidx.startup.InitializationProvider"
+72-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Asus\.gradle\caches\transforms-3\56421441767febfd92a36dc17f884646\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+73            android:authorities="com.gpstracking.app.androidx-startup"
+73-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Asus\.gradle\caches\transforms-3\56421441767febfd92a36dc17f884646\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+74            android:exported="false" >
+74-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Asus\.gradle\caches\transforms-3\56421441767febfd92a36dc17f884646\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+75            <meta-data
+75-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Asus\.gradle\caches\transforms-3\56421441767febfd92a36dc17f884646\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+76                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+76-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Asus\.gradle\caches\transforms-3\56421441767febfd92a36dc17f884646\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+77                android:value="androidx.startup" />
+77-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Asus\.gradle\caches\transforms-3\56421441767febfd92a36dc17f884646\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+78            <meta-data
+78-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Asus\.gradle\caches\transforms-3\d479a9758d0d75dd403221557f6ba8a5\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+79                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+79-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Asus\.gradle\caches\transforms-3\d479a9758d0d75dd403221557f6ba8a5\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+80                android:value="androidx.startup" />
+80-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Asus\.gradle\caches\transforms-3\d479a9758d0d75dd403221557f6ba8a5\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+81            <meta-data
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\9fb96e3a5a1d2a5f2fdb1318ead24dee\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+82                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\9fb96e3a5a1d2a5f2fdb1318ead24dee\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+83                android:value="androidx.startup" />
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\9fb96e3a5a1d2a5f2fdb1318ead24dee\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+84        </provider>
+85
+86        <receiver
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\9fb96e3a5a1d2a5f2fdb1318ead24dee\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+87            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\9fb96e3a5a1d2a5f2fdb1318ead24dee\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+88            android:directBootAware="false"
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\9fb96e3a5a1d2a5f2fdb1318ead24dee\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+89            android:enabled="true"
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\9fb96e3a5a1d2a5f2fdb1318ead24dee\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+90            android:exported="true"
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\9fb96e3a5a1d2a5f2fdb1318ead24dee\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+91            android:permission="android.permission.DUMP" >
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\9fb96e3a5a1d2a5f2fdb1318ead24dee\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+92            <intent-filter>
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\9fb96e3a5a1d2a5f2fdb1318ead24dee\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+93                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\9fb96e3a5a1d2a5f2fdb1318ead24dee\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\9fb96e3a5a1d2a5f2fdb1318ead24dee\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+94            </intent-filter>
+95            <intent-filter>
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\9fb96e3a5a1d2a5f2fdb1318ead24dee\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+96                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\9fb96e3a5a1d2a5f2fdb1318ead24dee\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\9fb96e3a5a1d2a5f2fdb1318ead24dee\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+97            </intent-filter>
+98            <intent-filter>
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\9fb96e3a5a1d2a5f2fdb1318ead24dee\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+99                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\9fb96e3a5a1d2a5f2fdb1318ead24dee\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\9fb96e3a5a1d2a5f2fdb1318ead24dee\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+100            </intent-filter>
+101            <intent-filter>
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\9fb96e3a5a1d2a5f2fdb1318ead24dee\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+102                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\9fb96e3a5a1d2a5f2fdb1318ead24dee\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\9fb96e3a5a1d2a5f2fdb1318ead24dee\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+103            </intent-filter>
+104        </receiver>
+105    </application>
+106
+107</manifest>
