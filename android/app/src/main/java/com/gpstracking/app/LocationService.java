@@ -351,7 +351,7 @@ public class LocationService extends Service implements LocationListener {
             
             RequestBody body = RequestBody.create(encryptedJson, MediaType.parse("application/json"));
             Request request = new Request.Builder()
-                    .url("http://localhost:3000/api/locations/upload/batch")
+                    .url("http://144.202.124.80:3000/api/locations/upload/batch")
                     .post(body)
                     .build();
 
